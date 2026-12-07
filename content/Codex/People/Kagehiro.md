@@ -1,0 +1,3 @@
+The ruthless militant commander who seized military leadership of the Temple of the Red Fog following the death of their previous leader, Hanomoto Genji. Cold, relentlessly disciplined, and possessing the rigid bearing of a seasoned warrior, Kagehiro operates beneath a surface seething with quiet, unforgiving samurai fury.
+
+Unlike the cult's priests who focus solely on underworld mysteries, Kagehiro transforms devotion into lethal martial resolve. Bound by an unyielding code of retribution, he views the Shinzatsu not merely as rival faction or political obstacle, but as the dishonorable murderers who struck down his master - driving him to wage a calculated, merciless campaign to avenge Genji's blood.
