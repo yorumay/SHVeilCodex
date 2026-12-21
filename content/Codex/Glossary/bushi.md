@@ -1,0 +1,3 @@
+The hereditary military nobility and professional warrior class of [[Kozakura]], encompassing [[samurai]] retainers, provincial guards, and sworn officers servign the [[tenno|Emperor]], the [[Shogun]], or regional [[daimyo]]. Bound by strict codes of loyalty, martial discipline, and personal honor, bushi train from youth in archery, horsemanship, polearms, and the iconic paired swords ([[daisho]]).
+
+While many bushi serve on the battlefield or govern provincial estates, elite garrisons are also entrusted with high-security duties - such as guarding imperial fortresses and patrolling border checkpoints.

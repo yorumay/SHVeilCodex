@@ -1,0 +1,5 @@
+![[kakemono-1797164099686.webp]]
+
+A vertical scroll of silk or handmade paper mounted on brocade borders and wooden rollers, designed to be hung for display inside a [[tokonoma]] or ceremonial hall. Featuring brushwork landscapes, classical poetry, Zen aphorisms, or sacred invocations, a kakemono is never left hanging permanently - instead, it is carefully rolled away and rotated to suit the season, occasion, or honored visitor.
+
+In the nuanced world of [[Kozakura]]n court politics and samurai etiquette, the choice of kakemono often carries subtle subtext. A host might hang an ancient poet's verse on transience to signal humility, or display bold, martial calligraphy to remind a rival of unyielding resolve - making careful observation of a room's scroll an essential habit for perspective diplomats and spies.

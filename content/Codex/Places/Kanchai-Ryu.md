@@ -1,0 +1,5 @@
+![[Kanchai-Ryu-1797163133844.webp]]
+
+The largest and most prestigious temple-monastery complex in all of Kozakura, constructed directly at the mountain headwaters where the Dai River begins its journey down from the Dragon's Spine. Established by the Way of Enlightenment school of Kanchai, this sprawling sanctuary of terraced wooden halls, cliffside pagodas, and cascading waterfalls dominates the rugged upper valley. 
+
+Drawing thousands of monks, scholars, and pilgrims from every corner of the empire, Kanchai-Ryu serves as the undisputed spiritual center of the Kanchai tradition. While fiercely protective of its monastic neutrality and ancient archives, the monastery's commanding position at the literal source of the Dai River grants its abbots immense moral and symbolic influence over the river-dependent realms below.

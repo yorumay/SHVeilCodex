@@ -1,0 +1,3 @@
+A fortified frontier town in eastern [[Chibana]] Province, situated only twelve miles west of [[Kodo]]'s border town of [[Ketiso]]. Separated from [[Kodo]] by an intervening wedge of the aggressive and expansionist [[Oie]] Province, Iwatenabe occupies a tense, strategically sensitive position along the western road network.
+
+Because Oie's rulers constantly eye neighboring territories for leverage and expansion, Iwatenabe maintains heightened vigilance - serving as [[Chibana]]'s primary eastern checkpoint, garrison post, and early-warning bastion against regional encroachment while facilitating overland trade toward the provincial capital.

@@ -1,0 +1,5 @@
+![[Kodo-1797080412747.webp]]
+
+The largest province on the main island of [[Shinkoku]], serving as the agricultural, economic, and political heartland of [[Kozakura]]. Dominated by the bustling [[tenno|imperial]] capital of [[Dojyu]], the province is defined by vast stretches of fertile farmland, terraced rice paddies, and prosperous rural estates. Nearly the entirety of Kodo's territory is occupied by the [[Dai Plain]] - the largerst expanse of arable land in all of [[Kozakura]] - making control over the province's harvests vital to feeding the realm and sustaining military campaigns.
+
+Snaking through the heart of the plain is the [[Dai River]], which supplies water, trade barges, and life to [[Dojyu]] before emptying into the sea near [[Odako]]. For centuries, the [[Dai River]] stood unmatched as the longest and mightiest waterway in Kozakura, only losing that distinction after the Night of [[Spellplague|Bluefire]] caused the [[sakuragawa|Sakuragawa River]] in northern [[Shizume]] Province to swell and flood dramatically.

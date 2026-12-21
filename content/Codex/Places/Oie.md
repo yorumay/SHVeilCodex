@@ -1,0 +1,5 @@
+An aggressive, expansionist province, stretching from the upper foothills of the Dragon's Spine mountains down along the headwaters of the Dia River. Long notorious across Shinkoku for its territorial ambition and opportunistic statecraft, Oie's rulers constantly probe neighboring borders for economic leverage and political advantage.
+
+While lacking the vast farmland of Kodo, Oie commands the more critical upper reachers of the Dai River. Its coffers swell from tariffs, timber, mountain ore, and river trade flowing downriver toward Dojyu and upstream into the Dragon's Spine.
+
+Situated along the bustling river artery, the wealthy capital of Hiyoku serves as Oie's commercial and administrative heart. Ruling over the city from the towering fortifications of Castle Ashigi, Oie's daimyo maintains a formidable standing garrison - keeping border towns like Kodo's Ketiso and Chibana's Iwatenabe on perpetual alert.

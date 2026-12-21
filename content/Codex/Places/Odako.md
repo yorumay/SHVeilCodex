@@ -1,0 +1,1 @@
+A bustling port city in [[Kodo]] province situated roughly twenty miles south where the [[Dai River]] empties into the sea, and about thirty miles southeast of [[Dojyu]]. Positioned to catch coastal trade and riverborne commerce, Odako serves as a vital maritime hub where merchant vessels, fishermen, and travelers moving between the river basin and the open ocean cross paths.

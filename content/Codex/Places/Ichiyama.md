@@ -1,0 +1,3 @@
+The tallest mountain in all of Kozakura and its most revered sacred peak. According to foundational myth, Ichiyama is the exact spot where the creator kami Izanami and Izanagi first stepped down from the floating rainbow bridge ([[Ame-no-Ukihashi]]) after churning and shaping the islands of the realm from the primordial brine. 
+
+Wreathed in sacred shimenawa cords, ancient shrines, and treacherous alpine winds near its summit, Ichiyama draws pilgrims, ascetics, and [[shukenja]] seeking divine blessing or spiritual purification - while its sheer height and mystical weight makes its upper slopes perilous for ordinary travelers.

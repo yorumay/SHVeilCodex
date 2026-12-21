@@ -1,0 +1,5 @@
+![[Sudai-1797080423474.webp]]
+
+A rugged, sparsely populated province dominated almost entirely by towering peaks, deep forests, and treacherous highland passes. The only reliably habitable territories lie along its southern edge - where the foothills of the [[Dragon's Spine]] mountains meet the borders of the [[Dai Plain]] - and along the harsher nothern slopes of the range, where the rough terrain and bitter weather make daily life far more arduous.
+
+Economically and agriculturally, Sudai holds little material value, and its untamed highlands are notorious for frequent [[yokai]] attacks that prey upon isolated settlements and travelers. Yet the province commands immense spiritual prestige across all of [[Kozakura]] because it houses [[Ichiyama]], the realm's tallest and most sacred mountain. As the hereditary steward of [[Ichiyama]], the daimyo of Sudai is universally respected across political lines - wielding religious authority and ceremonial honor far outweighting the province's modest wealth.

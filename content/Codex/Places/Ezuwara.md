@@ -1,0 +1,5 @@
+The infamous, haunted ancestral estate of the ruined Tanomitsu clan, known today as Ezuwara Castile. During the height of their power, the Tanomitsu were a prestigious samurai family holding high administrative offices within the [[bakufu]]. However, during the [[Hojo War]], the clan threw its full weight behind [[Hojo Todahiro]]. Following Todahiro's crushing defeat and exile, the victorious regime inflicted total annihilation upon the Tanomitsu - executing their leaders, slaughtering their bloodline, and burning or confiscating nearly all of their holdings.
+
+To this day, speaking the name Tanomitsu openly in [[Kozakura]] invites immediate suspiciion, political peril, or lethal reprisal from loyalist authorities.
+
+Rebuilt from its scorched foundations as Ezuwara Castile, the stronghold was awarded as a fief to the despised Yamashita clan, who played a key role in orchestrating the Tanomitsu's destruction. Despite its reconstructed walls, locals whisper that the estate remains deeply cursed - haunted by the vengeful spirits ([[onryo]]) of the butchered clan who refuse to yield their ancestral ground to their murderers.

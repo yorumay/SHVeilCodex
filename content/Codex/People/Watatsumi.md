@@ -1,0 +1,3 @@
+The ancient, revered deity and supreme kami of the oceans, tides, and maritime weather across Kozakura. Often depicted as an awe-inspiring sea dragon or a regal oceaning sovereign dwelling within a coral-and-pearl palace on the ocean floor, Watatsumi commands the currents, storms, and creatures of the deep.
+
+Sailors, pearl divers, coastal villagers, and sea spirit folk offer regular prayers and tributes to appease his volatile temperament and secure safe passage. His foremost mortal sanctuary stands upon the storm-carved cliffs of Okoroshima, where pilgrims and monarchs alike gather each autumn to honor his dominion.

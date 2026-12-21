@@ -1,0 +1,7 @@
+![[Yarujima-1797160096391.webp]]
+
+A remote, heavily guarded island sitatuted in the waters between [[Shinkoku]] and [[Hinomoto]], infamously known across the realm as *Exile Island*. Rising abruptly from the ocean, Yarujima is defined by a solitary, densely forested ridge that plunges steeply toward a narrow, jagged coastline. Deep ravines score the terrain, channeling rushing mountain streams that only level out where they meet the sea - creating small pockets of fertile coastal soil suitable for limited cultivation.
+
+The island contains only a single settlement, inhabited exclusively by military guards and their support staff. A dedicated naval vessel patrols the surrounding waters continuously, and approaching or landing upon Yarujima without an official pass sealed by the [[tenno|Emperor]] or the [[Shogun]] is strictly forbidden.
+
+Rather than granting disgraced noble, fallen commanders, or high-ranking political rivals an honorable death by [[harakiri]], the ruling regime occasionally sentences them to permanent exile on Yarujima. A vigilant garrison of [[bushi]] warriors maintains constant surveillance over the detainees, ensuring their complete isolation from the political intrigues of the mainland.

@@ -1,0 +1,3 @@
+A prominent coastal island resting within the sheltered waters of Omitsu Bay, lying just offshore from the bustling port city of Itzuhachi. Positioned directly along the bay's maritime approaches, Itzujima serves as a natural landmark and protective breakwater for vessels entering and departing Itzuhachi's busy harbor.
+
+Closely tied to the daily life, trade, and coastal defenses of Itzuhachi, the island proved sheltered anchorages, signal beacons, and lookout posts overlooking Omitsu Bay - making it an integral extension of the city's maritime reach.

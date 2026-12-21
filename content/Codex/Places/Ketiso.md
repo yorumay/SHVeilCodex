@@ -1,0 +1,3 @@
+A sizeable, bustling settlement positioned along the western frontier of Kodo province, sitting just twelve miles east of Iwatenabe across a narrow, contested corridor of the ambitious Oie Province. While ancient imperial gazetteers and cartographers mark Ketiso clearly on regional maps, remarkably little official chronicle exists regarding its early founding, giving the town a quiet, insular reputation despite its size.
+
+Surrounded by the outer agricultural estates of the Dai Plain, Ketiso fuctions as a vital market hub, granary depot, and border watchpost. Merchants, farmers, and travelers moving between Kodo and the western provinces pass through its gates daily, all keenly aware of the encroaching political ambitions of neighboring Oie.

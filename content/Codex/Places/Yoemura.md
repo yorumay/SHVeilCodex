@@ -1,0 +1,3 @@
+![[Yoemura-1797254164116.webp]]
+
+A smaller, picturesque port city situated along the [[Straits of Ama]], where swift tidal currents and sunlit waters frame a quiet harbor of weathered docks and merchant storehouses. Though far more modest in size than bustling [[Nakohama]], Yoemura commands widespread respect among warriors, scholars, and travelers as the home of the renowned [[Mizukirameki-ryu|Light-Sparkling-Water School]].

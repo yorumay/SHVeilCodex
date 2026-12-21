@@ -1,0 +1,3 @@
+A solemn ritual form of suicide by disembowelment practiced by members of Kozakura's warrior nobility to preserve or restore personal and family honor. Rather than enduring the disgrace of capture by an enemy, public execution, or moral failure, a disgraced warrior performs harakiri with a short blade (tanto) - demonstrating absolute composure, courage, and mastery over fear in the face of death.
+
+Because dying by one's own hand allows a noble to retain their dignity and protect their family name from total ruin, the Shogunate occasionally denies this privilege.

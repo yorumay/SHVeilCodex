@@ -1,0 +1,5 @@
+![[Iyabi-1797161998059.webp]]
+
+The prosperous, bustling capital city of [[Chibana]] Province and one of the premier commercial hubs of central [[Shinkoku]], Iyabi stands directly astride the vital junction where the [[Imperial Post Road]] - running westward from [[Dojyu]] - divides into two major arteries: the Southern Route leading toward [[Jitogawa]] and [[Masakado]], and the Northern Route winding toward [[Chimotoge]] and [[Renkyu]].
+
+Towering above the city's crowded merchant wards, guildhalls, and caravan inns stands the formidable castle of the ruling [[Hisakawa]] clan. From its high stone ramparts, the [[Hisakawa]] watch over every wagon, courier, and marching column passing through the junction - drawing immense wealth from the road tariffs while exercising decisive influence over central Kozakuran travel and trade.
